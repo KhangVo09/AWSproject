@@ -1,0 +1,2048 @@
+<!DOCTYPE html>
+<html lang="vi" class="js csstransforms3d">
+  <head><script src="/NguyenDuyHieu-SE185047-AWSFCJ/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=NguyenDuyHieu-SE185047-AWSFCJ/livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="generator" content="Hugo 0.135.0">
+    <meta
+  name="description"
+  content=""
+/>
+<meta name="author" content="hieundse185047@fpt.edu.vn" />
+
+    <link rel="icon" href="../../../images/favicon.png" type="image/png">
+
+    <title>Blog 1 :: Báo cáo thực tập</title>
+
+    
+    <link href="../../../css/nucleus.css?1765249671" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1765249671" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1765249671" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1765249671" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1765249671" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1765249671" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1765249671" rel="stylesheet">
+    <link href="../../../css/theme.css?1765249671" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1765249671" rel="stylesheet">
+    
+    <link href="../../../css/theme-workshop.css?1765249671" rel="stylesheet">
+    
+    
+
+    <script src="../../../js/jquery-3.3.1.min.js?1765249671"></script>
+
+    <style>
+      :root #header + #content > #left > #rlblock_left{
+          display:none !important;
+      }
+      
+    </style>
+    
+
+  </head>
+  <body class="" data-url="../../../vi/3-blogstranslated/3.1-blog1/">
+    <nav
+  id="sidebar"
+  class="showVisitedLinks"
+>
+   
+  <div id="header-wrapper">
+    <div id="header"><a id="logo" href="../../../">
+  <svg
+    id="Layer_1"
+    data-name="Layer 1"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 60 30"
+    width="30%"
+  >
+    <defs>
+      <style>
+        .cls-1 {
+          fill: #fff;
+        }
+        .cls-2 {
+          fill: #f90;
+          fill-rule: evenodd;
+        }
+      </style>
+    </defs>
+    <title>AWS-Logo_White-Color</title>
+    <path
+      class="cls-1"
+      d="M14.09,10.85a4.7,4.7,0,0,0,.19,1.48,7.73,7.73,0,0,0,.54,1.19.77.77,0,0,1,.12.38.64.64,0,0,1-.32.49l-1,.7a.83.83,0,0,1-.44.15.69.69,0,0,1-.49-.23,3.8,3.8,0,0,1-.6-.77q-.25-.42-.51-1a6.14,6.14,0,0,1-4.89,2.3,4.54,4.54,0,0,1-3.32-1.19,4.27,4.27,0,0,1-1.22-3.2A4.28,4.28,0,0,1,3.61,7.75,6.06,6.06,0,0,1,7.69,6.46a12.47,12.47,0,0,1,1.76.13q.92.13,1.91.36V5.73a3.65,3.65,0,0,0-.79-2.66A3.81,3.81,0,0,0,7.86,2.3a7.71,7.71,0,0,0-1.79.22,12.78,12.78,0,0,0-1.79.57,4.55,4.55,0,0,1-.58.22l-.26,0q-.35,0-.35-.52V2a1.09,1.09,0,0,1,.12-.58,1.2,1.2,0,0,1,.47-.35A10.88,10.88,0,0,1,5.77.32,10.19,10.19,0,0,1,8.36,0a6,6,0,0,1,4.35,1.35,5.49,5.49,0,0,1,1.38,4.09ZM7.34,13.38a5.36,5.36,0,0,0,1.72-.31A3.63,3.63,0,0,0,10.63,12,2.62,2.62,0,0,0,11.19,11a5.63,5.63,0,0,0,.16-1.44v-.7a14.35,14.35,0,0,0-1.53-.28,12.37,12.37,0,0,0-1.56-.1,3.84,3.84,0,0,0-2.47.67A2.34,2.34,0,0,0,5,11a2.35,2.35,0,0,0,.61,1.76A2.4,2.4,0,0,0,7.34,13.38Zm13.35,1.8a1,1,0,0,1-.64-.16,1.3,1.3,0,0,1-.35-.65L15.81,1.51a3,3,0,0,1-.15-.67.36.36,0,0,1,.41-.41H17.7a1,1,0,0,1,.65.16,1.4,1.4,0,0,1,.33.65l2.79,11,2.59-11A1.17,1.17,0,0,1,24.39.6a1.1,1.1,0,0,1,.67-.16H26.4a1.1,1.1,0,0,1,.67.16,1.17,1.17,0,0,1,.32.65L30,12.39,32.88,1.25A1.39,1.39,0,0,1,33.22.6a1,1,0,0,1,.65-.16h1.54a.36.36,0,0,1,.41.41,1.36,1.36,0,0,1,0,.26,3.64,3.64,0,0,1-.12.41l-4,12.86a1.3,1.3,0,0,1-.35.65,1,1,0,0,1-.64.16H29.25a1,1,0,0,1-.67-.17,1.26,1.26,0,0,1-.32-.67L25.67,3.64,23.11,14.34a1.26,1.26,0,0,1-.32.67,1,1,0,0,1-.67.17Zm21.36.44a11.28,11.28,0,0,1-2.56-.29,7.44,7.44,0,0,1-1.92-.67,1,1,0,0,1-.61-.93v-.84q0-.52.38-.52a.9.9,0,0,1,.31.06l.42.17a8.77,8.77,0,0,0,1.83.58,9.78,9.78,0,0,0,2,.2,4.48,4.48,0,0,0,2.43-.55,1.76,1.76,0,0,0,.86-1.57,1.61,1.61,0,0,0-.45-1.16A4.29,4.29,0,0,0,43,9.22l-2.41-.76A5.15,5.15,0,0,1,38,6.78a3.94,3.94,0,0,1-.83-2.41,3.7,3.7,0,0,1,.45-1.85,4.47,4.47,0,0,1,1.19-1.37A5.27,5.27,0,0,1,40.51.29,7.4,7.4,0,0,1,42.6,0a8.87,8.87,0,0,1,1.12.07q.57.07,1.08.19t.95.26a4.27,4.27,0,0,1,.7.29,1.59,1.59,0,0,1,.49.41.94.94,0,0,1,.15.55v.79q0,.52-.38.52a1.76,1.76,0,0,1-.64-.2,7.74,7.74,0,0,0-3.2-.64,4.37,4.37,0,0,0-2.21.47,1.6,1.6,0,0,0-.79,1.48,1.58,1.58,0,0,0,.49,1.18,4.94,4.94,0,0,0,1.83.92L44.55,7a5.08,5.08,0,0,1,2.57,1.6A3.76,3.76,0,0,1,47.9,11a4.21,4.21,0,0,1-.44,1.93,4.4,4.4,0,0,1-1.21,1.47,5.43,5.43,0,0,1-1.85.93A8.25,8.25,0,0,1,42.05,15.62Z"
+    ></path>
+    <path
+      class="cls-2"
+      d="M45.19,23.81C39.72,27.85,31.78,30,25,30A36.64,36.64,0,0,1,.22,20.57c-.51-.46-.06-1.09.56-.74A49.78,49.78,0,0,0,25.53,26.4,49.23,49.23,0,0,0,44.4,22.53C45.32,22.14,46.1,23.14,45.19,23.81Z"
+    ></path>
+    <path
+      class="cls-2"
+      d="M47.47,21.21c-.7-.9-4.63-.42-6.39-.21-.53.06-.62-.4-.14-.74,3.13-2.2,8.27-1.57,8.86-.83s-.16,5.89-3.09,8.35c-.45.38-.88.18-.68-.32C46.69,25.8,48.17,22.11,47.47,21.21Z"
+    ></path>
+  </svg>
+</a>
+</div>
+     <div class="searchbox">
+    <label for="search-by"><i class="fas fa-search"></i></label>
+    <input data-search-input id="search-by" type="search" placeholder="Search...">
+    <span data-search-clear=""><i class="fas fa-times"></i></span>
+</div>
+
+<script type="text/javascript" src="../../../js/lunr.min.js?1765249671"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1765249671"></script>
+<script type="text/javascript">
+    
+        var baseurl = "http:\/\/localhost:1313\/NguyenDuyHieu-SE185047-AWSFCJ\/\/vi";
+    
+</script>
+<script type="text/javascript" src="../../../js/search.js?1765249671"></script>
+ 
+  </div>
+
+  <div class="highlightable">
+    <ul class="topics">
+               
+<li
+  data-nav-id="/vi/2-proposal/"
+  title="Đề Xuất Dự Án"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/2-proposal/">
+     <b> 1. </b> Đề Xuất Dự Án 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/2-proposal/teammember/"
+  title="Báo cáo bản đề xuất"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/2-proposal/teammember/">
+    Báo cáo bản đề xuất 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/vi/1-worklog/"
+  title="Nhật ký công việc"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/">
+     <b> 1. </b> Nhật ký công việc 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/1-worklog/1.1-week1/"
+  title="Worklog Tuần 1"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.1-week1/">
+     <b> 1.1. </b> Worklog Tuần 1 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.7-week7/"
+  title="Worklog Tuần 7"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.7-week7/">
+     <b> 1.7. </b> Worklog Tuần 7 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.8-week8/"
+  title="Worklog Tuần 8"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.8-week8/">
+     <b> 1.8. </b> Worklog Tuần 8 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.9-week9/"
+  title="Worklog Tuần 9"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.9-week9/">
+     <b> 1.9. </b> Worklog Tuần 9 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.2-week2/"
+  title="Worklog Tuần 2"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.2-week2/">
+     <b> 1.2. </b> Worklog Tuần 2 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.10-week10/"
+  title="Worklog Tuần 10"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.10-week10/">
+     <b> 1.10. </b> Worklog Tuần 10 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.11-week11/"
+  title="Worklog Tuần 11"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.11-week11/">
+     <b> 1.11. </b> Worklog Tuần 11 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.12-week12/"
+  title="Worklog Tuần 12"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.12-week12/">
+     <b> 1.12 </b> Worklog Tuần 12 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.3-week3/"
+  title="Worklog Tuần 3"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.3-week3/">
+     <b> 1.3. </b> Worklog Tuần 3 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.4-week4/"
+  title="Worklog Tuần 4"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.4-week4/">
+     <b> 1.4. </b> Worklog Tuần 4 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.5-week5/"
+  title="Worklog Tuần 5"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.5-week5/">
+     <b> 1.5. </b> Worklog Tuần 5 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.6-week6/"
+  title="Worklog Tuần 6"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/1-worklog/1.6-week6/">
+     <b> 1.6. </b> Worklog Tuần 6 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/vi/3-blogstranslated/"
+  title="Các bài blogs đã dịch"
+  class="dd-item 
+        parent
+        
+        
+        "
+>
+  <a href="../../../vi/3-blogstranslated/">
+     <b> 3. </b> Các bài blogs đã dịch 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/3-blogstranslated/3.1-blog1/"
+  title="Blog 1"
+  class="dd-item 
+        
+        active
+        
+        "
+>
+  <a href="../../../vi/3-blogstranslated/3.1-blog1/">
+     <b> 3.1. </b> Blog 1 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/3-blogstranslated/3.2-blog2/"
+  title="Blog 2"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/3-blogstranslated/3.2-blog2/">
+     <b> 3.2. </b> Blog 2 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/3-blogstranslated/3.3-blog3/"
+  title="Blog 3"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/3-blogstranslated/3.3-blog3/">
+     <b> 3.3. </b> Blog 3 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/vi/4-eventparticipated/"
+  title="Các sự kiện đã tham gia"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/4-eventparticipated/">
+     <b> 4. </b> Các sự kiện đã tham gia 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/4-eventparticipated/4.2-event2/"
+  title="Sự kiện 2"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/4-eventparticipated/4.2-event2/">
+     <b> 4.2. </b> Sự kiện 2 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/4-eventparticipated/4.1-event1/"
+  title="Sự kiện 1"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/4-eventparticipated/4.1-event1/">
+     <b> 4.1. </b> Sự kiện 1 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/vi/6-self-evaluation/"
+  title="Tự đánh giá"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/6-self-evaluation/">
+     <b> 6. </b> Tự đánh giá 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+           
+<li
+  data-nav-id="/vi/7-feedback/"
+  title="Chia sẻ, đóng góp ý kiến"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/7-feedback/">
+     <b> 7. </b> Chia sẻ, đóng góp ý kiến 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+           
+<li
+  data-nav-id="/vi/5-workshop/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/5-workshop/5.1-workshop-overview/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.1-workshop-overview/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.2-prerequiste/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.2-prerequiste/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.3-s3-vpc/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.3-s3-vpc/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.3-s3-vpc/5.3.2-test-gwe/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.3-s3-vpc/5.3.2-test-gwe/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.4-s3-onprem/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.4-s3-onprem/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/5-workshop/5.4-s3-onprem/5.4.1-prepare/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.4-s3-onprem/5.4.1-prepare/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.5-policy/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.5-policy/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.6-cleanup/"
+  title=""
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../vi/5-workshop/5.6-cleanup/">
+     
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+    
+    </ul>
+
+     
+    <section id="shortcuts">
+      <h3>
+        More
+      </h3>
+      <ul>
+        
+        <li>
+          <a class="padding" href="https://www.facebook.com/groups/awsstudygroupfcj/"
+            ><i class='fab fa-facebook'></i> AWS Study Group</a
+          >
+        </li>
+        
+      </ul>
+    </section>
+     
+    <section id="prefooter">
+      <hr />
+      <ul>
+        
+        <li>
+          <a class="padding">
+            <i class="fas fa-language fa-fw"></i>
+            <div class="select-style">
+              <select id="select-language" onchange="location = this.value;">
+                       
+                <option
+                  id="en"
+                  value="http://localhost:1313/NguyenDuyHieu-SE185047-AWSFCJ/3-blogstranslated/3.1-blog1/"
+                >
+                  English
+                </option>
+                            
+                <option
+                  id="vi"
+                  value="http://localhost:1313/NguyenDuyHieu-SE185047-AWSFCJ/vi/3-blogstranslated/3.1-blog1/"
+                  selected
+                >
+                  Tiếng Việt
+                </option>
+                   
+              </select>
+              <svg
+                version="1.1"
+                id="Capa_1"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                x="0px"
+                y="0px"
+                width="255px"
+                height="255px"
+                viewBox="0 0 255 255"
+                style="enable-background: new 0 0 255 255"
+                xml:space="preserve"
+              >
+                <g>
+                  <g id="arrow-drop-down">
+                    <polygon points="0,63.75 127.5,191.25 255,63.75 		" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </a>
+        </li>
+         
+        <li>
+          <a class="padding" href="#" data-clear-history-toggle=""
+            ><i class="fas fa-history fa-fw"></i> Clear History</a
+          >
+        </li>
+        
+      </ul>
+    </section>
+    
+    <section id="footer"><left>
+    
+    <b> Workshop</b> <br>
+    <img src="https://hitwebcounter.com/counter/counter.php?page=7920860&style=0038&nbdigits=9&type=page&initCount=0"
+        title="Migrate" Alt="web counter" border="0" /></a> <br>
+    <b> <a href="https://cloudjourney.awsstudygroup.com/">Cloud Journey</a></b> <br>
+    <img src="https://hitwebcounter.com/counter/counter.php?page=7830807&style=0038&nbdigits=9&type=page&initCount=0"
+        title="Total CLoud Journey" Alt="web counter" border="0" />
+
+</left>
+<left>
+    <br>
+    <br>
+    <b>Last Updated</b><br>
+    <i>
+        <span id="lastUpdated" style="color:orange;"></span>
+    </i>
+
+    <script>
+        
+        const today = new Date();
+        
+        const formattedDate = today.toLocaleDateString('en-GB');
+        
+        document.getElementById('lastUpdated').textContent = formattedDate;
+    </script>
+</left>
+<left>
+    <br>
+    <br>
+    <b> Team </b> <br>
+
+    <i> <a href="https://www.facebook.com/groups/660548818043427" style="color:orange">First Cloud Journey </a> <br>
+
+    </i>
+</left>
+
+<script async defer src="https://buttons.github.io/buttons.js"></script>
+</section>
+  </div>
+</nav>
+
+
+
+
+        <section id="body">
+        <div id="overlay"></div>
+        <div class="padding highlightable">
+              
+              <div>
+                <div id="top-bar">
+                
+                
+                <div id="breadcrumbs" itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb">
+                    <span id="sidebar-toggle-span">
+                        <a href="#" id="sidebar-toggle" data-sidebar-toggle="">
+                          <i class="fas fa-bars"></i>
+                        </a>
+                    </span>
+                  
+                  <span id="toc-menu"><i class="fas fa-list-alt"></i></span>
+                  
+                  <span class="links">
+                 
+                 
+                    
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            <a href='../../../vi/'>Báo cáo thực tập</a> > <a href='../../../vi/3-blogstranslated/'>Các bài blogs đã dịch</a> > Blog 1
+          
+        
+          
+        
+          
+        
+                 
+                  </span>
+                </div>
+                
+                    <div class="progress">
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#tiền-đề-prerequisites"><strong>Tiền đề (Prerequisites)</strong></a></li>
+    <li><a href="#hướng-dẫn-từng-bước-walkthrough"><strong>Hướng dẫn từng bước (Walkthrough)</strong></a>
+      <ul>
+        <li><a href="#bước-1-xác-thực-trong-aws-toolkit-cho-visual-studio"><strong>Bước 1: Xác thực trong AWS Toolkit cho Visual Studio</strong></a></li>
+        <li><a href="#bước-2-clone-ứng-dụng-mẫu-sample"><strong>Bước 2: Clone ứng dụng mẫu (sample)</strong></a></li>
+        <li><a href="#heading"></a></li>
+        <li><a href="#bước-3-thiết-lập-nguồn-nuget-riêng-private-nuget-feed"><strong>Bước 3: Thiết lập nguồn NuGet riêng (private NuGet feed)</strong></a></li>
+        <li><a href="#bước-4-bắt-đầu-di-chuyển-begin-porting"><strong>Bước 4: Bắt đầu di chuyển (Begin porting)</strong></a></li>
+        <li><a href="#bước-4-xem-tổng-quan-di-chuyển"><strong>Bước 4: Xem tổng quan di chuyển</strong></a></li>
+        <li><a href="#bước-5-xem-từng-file-và-chấp-nhận-thay-đổi"><strong>Bước 5: Xem từng file và chấp nhận thay đổi</strong></a></li>
+        <li><a href="#bước-6-chạy-ứng-dụng--các-công-việc-còn-tồn"><strong>Bước 6: Chạy ứng dụng / Các công việc còn tồn</strong></a></li>
+        <li><a href="#dọn-dẹp-cleanup"><strong>Dọn dẹp (Cleanup)</strong></a></li>
+      </ul>
+    </li>
+    <li><a href="#kết-luận-conclusion"><strong>Kết luận (Conclusion)</strong></a>
+      <ul>
+        <li><a href="#artur-rodrigues">Artur Rodrigues</a></li>
+        <li><a href="#juveria-kanodia">Juveria Kanodia</a></li>
+        <li><a href="#mark-fawaz">Mark Fawaz</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
+</div>
+
+                
+              </div>
+            </div>
+            
+        <div id="head-tags">
+        
+
+        </div>
+        
+        <div id="body-inner">
+          
+            <h1>
+              
+              Blog 1
+            </h1>
+          
+
+        
+
+
+
+	<hr>
+<p><a href="https://aws.amazon.com/blogs/modernizing-with-aws/">Microsoft Workloads on AWS</a></p>
+<h1 id="di-chuyển-ứng-dụng-net-framework-sang-linux-với-aws-transform-cho-net"><strong>Di chuyển ứng dụng .NET Framework sang Linux với AWS Transform cho .NET</strong></h1>
+<p>Bởi Neeraj Handa, Artur Rodrigues, Juveria Kanodia, and Mark Fawaz ngày 17 tháng năm 2025 tại <a href="https://aws.amazon.com/blogs/modernizing-with-aws/category/artificial-intelligence/">Artificial Intelligence</a>, <a href="https://aws.amazon.com/blogs/modernizing-with-aws/category/artificial-intelligence/generative-ai/aws-transform/">AWS Transform</a>, <a href="https://aws.amazon.com/blogs/modernizing-with-aws/category/artificial-intelligence/generative-ai/">Generative AI</a>, <a href="https://aws.amazon.com/blogs/modernizing-with-aws/category/post-types/technical-how-to/">Technical How-to</a>, <a href="https://aws.amazon.com/blogs/modernizing-with-aws/category/aws-on-windows/">Windows on AWS</a> <a href="https://aws.amazon.com/blogs/modernizing-with-aws/port-your-net-framework-applications-to-linux-with-aws-transform-for-net/">Permalink</a>.</p>
+<p>Gần đây, chúng tôi đã <a href="https://aws.amazon.com/about-aws/whats-new/2025/05/aws-transform-net-generally-available/">công bố khả năng ra mắt chung (general availability) của AWS Transform cho .NET</a>, dịch vụ AI “agentic” đầu tiên dành cho hiện đại hóa các ứng dụng .NET ở quy mô. Với <a href="https://aws.amazon.com/transform/net/">AWS Transform cho .NET</a>, bạn có thể tăng tốc việc hiện đại hóa các ứng dụng .NET Framework sang .NET đa nền tảng lên đến 4 lần. Vì .NET 8 và các phiên bản tiếp theo là đa nền tảng (cross-platform), bạn có thể chạy các ứng dụng .NET 8 trên Linux và giảm chi phí đồng thời cải thiện bảo mật, hiệu năng, tính hiệu quả và khả năng mở rộng.</p>
+<p>Trong bài viết này, bạn sẽ học cách di chuyển (port) một ứng dụng web .NET Framework sang .NET 8 bằng AWS Transform cho .NET.</p>
+<h2 id="tiền-đề-prerequisites"><strong>Tiền đề (Prerequisites)</strong></h2>
+<p>Để làm theo hướng dẫn này, bạn nên có các điều kiện sau:</p>
+<ol>
+<li>
+<p>Visual Studio 2022.</p>
+</li>
+<li>
+<p><a href="https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.AWSToolkitforVisualStudio2022">AWS Toolkit với Amazon Q.</a></p>
+</li>
+<li>
+<p><a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html">IAM Identity Center</a> trong tài khoản AWS của bạn.</p>
+</li>
+<li>
+<p><a href="https://docs.aws.amazon.com/transform/latest/userguide/transform-setup.html">Đăng ký (subscription) AWS Transform.</a></p>
+</li>
+</ol>
+<h2 id="hướng-dẫn-từng-bước-walkthrough"><strong>Hướng dẫn từng bước (Walkthrough)</strong></h2>
+<h3 id="bước-1-xác-thực-trong-aws-toolkit-cho-visual-studio"><strong>Bước 1: Xác thực trong AWS Toolkit cho Visual Studio</strong></h3>
+<p>Để truy cập AWS Toolkit trong Visual Studio 2022, từ thanh menu chọn <strong>Extensions → AWS Toolkit → Getting Started</strong>. Trong bảng AWS Toolkit, dưới mục <em>Amazon Q Developer &amp; AWS Transform</em>, chọn <strong>Enable</strong>.</p>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-1.png"></p>
+<p><em>Hình 1 – Các tùy chọn xác thực của AWS Toolkit</em></p>
+<p>Tiếp theo, để xác thực, bạn có hai lựa chọn: <strong>Amazon Q Developer</strong> và <strong>AWS Transform</strong>. Để đăng ký người dùng vào AWS Transform, làm theo hướng dẫn trong trang <a href="https://docs.aws.amazon.com/transform/latest/userguide/transform-user-management.html">tài liệu</a> của chúng tôi. Nếu bạn đăng nhập dưới quyền người dùng AWS Transform, bạn có thể truy cập chức năng transformation. Ngoài ra, nếu bạn <a href="https://aws.amazon.com/q/developer/pricing/">đăng ký Amazon Q Developer Pro</a>, bạn sẽ nhận được các lợi ích bổ sung như hỗ trợ hoàn thiện mã và chat trong IDE, cũng như chức năng transformation trong Visual Studio.<img src="../../../static/images/3-BlogImage/Blog1/blog1-2.png"></p>
+<p><em>Hình 2 – Các trường thông tin Amazon Q Developer &amp; AWS Transform trong AWS Toolkit</em></p>
+<p>Khi bạn tạo một profile mới, nhập tên vào trường <em>Profile Name</em>. Ví dụ, họ chọn <em>arturQDeveloper</em>. Thiết lập <em><strong>Start URL</strong></em> — URL này có thể tìm trong phần thiết lập AWS Transform hoặc Amazon Q Developer.</p>
+<p>Xác nhận rằng <em>Profile Region</em> là đúng. AWS Transform và Amazon Q Developer hiện hỗ trợ ở các vùng <strong>us-east-1</strong> và <strong>eu-central-1</strong>. Đảm bảo vùng IAM Identity Center (<strong>SSO Region</strong>) trùng khớp với lựa chọn của bạn.</p>
+<p>Cuối cùng, để xác thực, chọn <strong>Connect</strong>, hệ thống sẽ mở trình duyệt để bạn nhập tên người dùng và mật khẩu.</p>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-3.png"></p>
+<p><em>Hình 3 – Cấu hình hồ sơ (profile) AWS Transform</em></p>
+<h3 id="bước-2-clone-ứng-dụng-mẫu-sample"><strong>Bước 2: Clone ứng dụng mẫu (sample)</strong></h3>
+<p>Để khám phá ứng dụng mẫu mà bạn sẽ di chuyển sang .NET 8 trong bài viết này, clone <a href="https://github.com/aws-samples/bobs-used-bookstore-classic/tree/transform-blog">repository mẫu</a> về một thư mục trên hệ thống của bạn. Trong ví dụ, thư mục là <em>C:\code.</em></p>
+<p>Các bước sau minh họa người dùng “bob” nhân bản (clone) kho lưu trữ và chuyển sang nhánh</p>
+<p>PowerShell</p>
+<p>C:\code&gt; git clone <a href="https://github.com/aws-samples/bobs-used-bookstore-classic">https://github.com/aws-samples/bobs-used-bookstore-classic</a></p>
+<p>Cloning into &lsquo;bobs-used-bookstore-classic&rsquo;&hellip;</p>
+<p>C:\code&gt; cd bobs-used-bookstore-classic</p>
+<p>C:\code\bobs-used-bookstore-classic&gt; git checkout transform-blog branch &rsquo;transform-blog&rsquo; set up to track &lsquo;origin/transform-blog&rsquo;.</p>
+<p>Switched to a new branch &rsquo;transform-blog&rsquo;</p>
+<p>Branch transform-blog chứa thư mục với các gói NuGet riêng mà bạn sẽ dùng như một nguồn NuGet riêng (private NuGet feed).</p>
+<p>Mở giải pháp BobsBookstoreClassic.sln trong Visual Studio để xem cấu trúc mã nguồn và chạy ứng dụng cục bộ.</p>
+<h4 id="tổng-quan-ứng-dụng-mẫu"><strong>Tổng quan ứng dụng mẫu</strong></h4>
+<p>PowerShell</p>
+<p>C:\code\bobs-used-bookstore-classic</p>
+<p>├───app</p>
+<p>│   ├───Bookstore.Data</p>
+<p>│   ├───Bookstore.Domain</p>
+<p>│   ├───Bookstore.Domain.Tests</p>
+<p>│   ├───Bookstore.Web</p>
+<p>│   └───Bookstore.Web.Tests</p>
+<p>├───db-scripts</p>
+<p>└───nuget-packages</p>
+<p>Ứng dụng Bob’s Used Books Classic là một ứng dụng thương mại điện tử mẫu sử dụng ASP.NET MVC nhắm tới .NET Framework 4.8. Giải pháp này bao gồm nhiều dự án. Tệp <em><code>BobsBookstoreClassic.sln</code></em> nằm ở thư mục gốc của cây ứng dụng.</p>
+<ul>
+<li>
+<p><strong>Bookstore.Web</strong>: ứng dụng web ASP.NET MVC — giao diện người dùng</p>
+</li>
+<li>
+<p><strong>Bookstore.Domain</strong>: mô hình miền và interface (phát hành như gói NuGet riêng)</p>
+</li>
+<li>
+<p><strong>Bookstore.Data</strong>: lớp truy cập dữ liệu (repository, services)</p>
+</li>
+<li>
+<p><strong>Bookstore.Common</strong>: các lớp tiện ích chia sẻ</p>
+</li>
+<li>
+<p><strong>Bookstore.Web.Tests</strong> và <strong>Bookstore.Domain</strong>.Tests: các dự án kiểm thử đơn vị (unit test).</p>
+</li>
+</ul>
+<p>Trong repository clone, bạn sẽ tìm thư mục <em>nuget-packages</em>, chứa hai gói NuGet của <em>Bookstore.Common</em>. Nhiều dự án doanh nghiệp sử dụng các gói NuGet riêng để chia sẻ phụ thuộc nội bộ. AWS Transform cho .NET có thể truy vấn và cập nhật các tham chiếu gói NuGet từ các nguồn riêng này.</p>
+<p>Giải pháp BobsBookstoreClassic yêu cầu dự án <em>Bookstore.Web</em> tham chiếu tới gói <em>Bookstore.Common</em> phiên bản 1.0.0, tương thích với .NET Framework 4.8. Gói khác trong thư mục là <em>Bookstore.Common</em> phiên bản 2.0.0, tương thích với .NET 8.0. AWS Transform cho .NET sẽ tự động dùng phiên bản 2.0.0 trong mã nguồn mà bạn di chuyển.</p>
+<p>Dự án Bookstore.Web tham chiếu đến gói cục bộ Bookstore.Common phiên bản 1.0.0.</p>
+<p>&lt;ItemGroup&gt;</p>
+<pre><code>\&lt;PackageReference Include\=&quot;Bookstore.Common&quot;\&gt;
+
+	 \&lt;Version\&gt;1.0.0\&lt;/Version\&gt;
+
+\&lt;/PackageReference\&gt;
+
+\&lt;\!-- Các tham chiếu gói khác \--\&gt;
+</code></pre>
+<p>&lt;/ItemGroup&gt;</p>
+<h3 id="heading"></h3>
+<h3 id="bước-3-thiết-lập-nguồn-nuget-riêng-private-nuget-feed"><strong>Bước 3: Thiết lập nguồn NuGet riêng (private NuGet feed)</strong></h3>
+<p>Trong môi trường doanh nghiệp, các tổ chức có thể dùng các giải pháp quản lý gói để lưu các gói NuGet riêng cho nội bộ. Để minh họa hỗ trợ cho NuGet riêng trong AWS Transform cho .NET, ứng dụng mẫu này dùng nguồn NuGet đơn giản dựa trên thư mục cục bộ để dễ tái hiện.</p>
+<ol>
+<li>
+<p>Trong Visual Studio, chọn **Tools → NuGet Package Manager → Package Manager Settings.<img src="../../../static/images/3-BlogImage/Blog1/blog1-4.png">**<em>Hình 4 – Tùy chọn menu Package Manager Settings</em></p>
+</li>
+<li>
+<p>Trong cửa sổ thiết lập Package Manager Settings, chọn <em><strong>Package sources</strong></em>, rồi bấm biểu tượng + để thêm nguồn mới. (Hinh 5)</p>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-5.png"><br>
+<em>Hình 5 – Thêm một nguồn gói (package source) mới</em></p>
+</li>
+<li>
+<p>Chọn nguồn mới, đặt tên (ví dụ <strong>BobsUsedBookstoreLocal</strong>) và nhập đường dẫn thư mục <strong>nuget-packages</strong> của repository clone làm <em>Source</em>. Nhấn <strong>Update</strong> rồi <strong>OK</strong> để đóng hộp thoại.<img src="../../../static/images/3-BlogImage/Blog1/blog1-6.png"><em>Hình 6 – Cấu hình nguồn gói cho các gói NuGet riêng cục bộ</em></p>
+</li>
+<li>
+<p>Để xác minh nguồn gói được cấu hình đúng, trong <strong>Solution Explorer</strong> chọn <strong>Bookstore.Web</strong>, vào menu <strong>Project</strong> chọn <strong>Manage NuGet Packages</strong>.<img src="../../../static/images/3-BlogImage/Blog1/blog1-7.png"><em>Hình 7 – Tùy chọn menu xem gói NuGet</em></p>
+</li>
+<li>
+<p>Trong dropdown <em><strong>Package source</strong></em>, chọn <strong>BobsUsedBookstoreLocal</strong>. <img src="../../../static/images/3-BlogImage/Blog1/blog1-8.png"></p>
+<p><em>Hình 8 – Chọn nguồn gói cục bộ (local package feed)</em></p>
+</li>
+<li>
+<p>Trong <em>Top-level packages</em>, chọn <strong>Bookstore.Common</strong>. Dropdown <em>Version</em> nên hiển thị <strong>phiên bản 2.0.0</strong>. <img src="../../../static/images/3-BlogImage/Blog1/blog1-9.png"></p>
+<p><em>Hình 9 – Các phiên bản gói NuGet trong Trình quản lý gói (Package Manager)</em></p>
+</li>
+</ol>
+<h3 id="bước-4-bắt-đầu-di-chuyển-begin-porting"><strong>Bước 4: Bắt đầu di chuyển (Begin porting)</strong></h3>
+<p>Để bắt đầu quá trình di chuyển</p>
+<ol>
+<li>
+<p>Mở file <strong>Startup.cs</strong> trong dự án <strong>Bookstore.Web.</strong> Khi mở file C#, hệ thống kích hoạt language server, một thành phần của AWS Toolkit cần thiết để Amazon Q phân tích code.</p>
+</li>
+<li>
+<p>Trong Solution Explorer, nhấn chuột phải vào giải pháp <strong>BobsBookstoreClassic.</strong></p>
+</li>
+<li>
+<p>Chọn <strong>Port project with AWS Transform</strong>.<img src="../../../static/images/3-BlogImage/Blog1/blog1-10.png"></p>
+<p><em>Hình 10 – Chọn tùy chọn Port solution with AWS Transform</em></p>
+</li>
+</ol>
+<p>Các tùy chọn cấu hình transformation:</p>
+<ul>
+<li>
+<p><em><strong>Exclude .NET Standard projects from the transformation plan</strong></em>: kiểm tra tùy chọn này nếu bạn muốn loại bỏ các dự án .NET Standard khỏi kế hoạch di chuyển — các dự án này đã hỗ trợ đa nền tảng và có thể tiếp tục hoạt động trên cả môi trường legacy và hiện đại nếu giữ nguyên.</p>
+</li>
+<li>
+<p><em><strong>Transform MVC Razor Views to ASP.NET Core Razor Views</strong></em>: chuyển đổi các view Razor từ MVC sang định dạng Razor của ASP.NET Core. AWS Transform hiện hỗ trợ chuyển đổi mã Razor bên trong file view MVC.</p>
+</li>
+<li>
+<p><em><strong>Check the NuGet sources and get .NET compatible package versions</strong></em>: xác thực và cập nhật các tham chiếu gói NuGet từ tất cả nguồn gói trong Visual Studio, bao gồm cả các nguồn riêng (private ones).</p>
+</li>
+</ul>
+<p>Sau khi chọn cấu hình xong, bấm <strong>Start</strong> để bắt đầu porting.<img src="../../../static/images/3-BlogImage/Blog1/blog1-11.png"></p>
+<p><em>Hình 11 – Cấu hình cho AWS Transform cho .NET</em></p>
+<p>Ngăn <strong>Code Transformation Plan</strong> xuất hiện, hiển thị chi tiết chuyển đổi của giải pháp của bạn. Trong phần Code groups, AWS Transform tự động nhóm các dự án liên quan lại với nhau để di chuyển hiệu quả, xác định toàn bộ các phụ thuộc của các dự án cấp cao trong giải pháp, và tạo chuỗi chuyển đổi logic dựa trên các phụ thuộc đó.<img src="../../../static/images/3-BlogImage/Blog1/blog1-12.png"></p>
+<p><em>Hình 12 – Kế hoạch chuyển đổi (Transformation Plan) – Các nhóm mã (Code groups)</em></p>
+<h3 id="bước-4-xem-tổng-quan-di-chuyển"><strong>Bước 4: Xem tổng quan di chuyển</strong></h3>
+<p>Khi công việc transformation hoàn thành, AWS Transform hiển thị một bản tóm tắt <em>Transformation summary</em>, cho biết trạng thái di chuyển từng dự án.</p>
+<p>Để tải xuống bản tóm tắt quá trình chuyển đổi, tải xuống tóm tắt dưới dạng tệp .md và chọn thư mục lưu trữ trên máy của bạn.<img src="../../../static/images/3-BlogImage/Blog1/blog1-13.png"></p>
+<p><em>Hình 14 – Bản tóm tắt quá trình chuyển đổi</em></p>
+<p>Bản tóm tắt hiển thị tổng quan các dự án đã được hiện đại hóa, cùng với thông tin chi tiết như các thay đổi quan trọng, phụ thuộc, cấu hình build và lỗi nếu có.</p>
+<p>Ví dụ, bản tóm tắt có thể có nội dung như sau:</p>
+<p><em>**SolutionTransformationSummary**</em></p>
+<p><em># Comprehensive .NET 8 Migration Summary for Bookstore Application</em></p>
+<p><em>The Bookstore application has been migrated from .NET Framework 4.8 to .NET 8.0, affecting multiple projects in the solution. This migration involved standardizing all projects to the modern SDK-style format and updating associated dependencies and infrastructure components.</em></p>
+<p><em>## Core Project Changes</em></p>
+<p><em>- **All Projects**:</em></p>
+<p><em>- Converted from legacy XML project format to modern SDK-style format</em></p>
+<p><em>- Removed AssemblyInfo.cs files in favor of project-file managed metadata</em></p>
+<p><em>- Migrated from packages.config to PackageReference format</em></p>
+<p><em>- Added dependencies on Bookstore.Common v2.0.0 across projects</em></p>
+<p><em>- **Bookstore.Domain &amp; Bookstore.Data**:</em></p>
+<p><em>- Updated target framework from net48 to net8.0</em></p>
+<p><em>- Removed framework-specific conditional compilation constants</em></p>
+<p><em>- Added System.Configuration.ConfigurationManager package in Data project</em></p>
+<p><em>- Maintained Entity Framework 6.5.1 and AWSSDK dependencies</em></p>
+<p><em>## Web Application Modernization</em></p>
+<p><em>- **Hosting Model**:</em></p>
+<p><em>- Replaced Global.asax with Program.cs using WebApplication builder pattern</em></p>
+<p><em>- Migrated from Web.config to appsettings.json</em></p>
+<p><em>- **Infrastructure Updates**:</em></p>
+<p><em>- Switched from OWIN middleware to ASP.NET Core middleware components</em></p>
+<p><em>- Replaced Autofac with built-in ASP.NET Core dependency injection</em></p>
+<p><em>- Updated from System.Web.Mvc to Microsoft.AspNetCore.Mvc namespaces</em></p>
+<p><em>- Relocated static files from Content/Scripts to wwwroot directory</em></p>
+<p><em>- **Authentication**:</em></p>
+<p><em>- Updated cookie handling mechanisms to ASP.NET Core APIs</em></p>
+<p><em>- AWS Cognito integration requires reimplementation</em></p>
+<p><em>## Test Projects</em></p>
+<p><em>- **All Test Projects**:</em></p>
+<p><em>- Updated to .NET 8.0 target framework</em></p>
+<p><em>- Added Microsoft.NET.Test.Sdk and xunit.runner.visualstudio</em></p>
+<p><em>- Simplified build process with automatic dependency resolution</em></p>
+<p><em>- Updated test framework dependencies to latest versions with wildcard versioning</em></p>
+<p>Bản tóm tắt là nguồn thông tin quan trọng về những gì đã được thay đổi trong quá trình di chuyển.</p>
+<h3 id="bước-5-xem-từng-file-và-chấp-nhận-thay-đổi"><strong>Bước 5: Xem từng file và chấp nhận thay đổi</strong></h3>
+<p>Để xem các thay đổi chi tiết, chọn <strong>View diffs</strong> trong panel <strong>Transformation summary</strong>.<img src="../../../static/images/3-BlogImage/Blog1/blog1-14.png"></p>
+<p><em>Hình 15 – Nút “View diffs” trong bản tóm tắt chuyển đổi</em></p>
+<p>AWS Transform sẽ hiển thị các file đã bị sửa đổi trong hub <strong>AWS Transform Hub</strong>.</p>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-15.png"></p>
+<p><em>Image 16 – Ngăn View diffs</em></p>
+<p>Bài viết này tập trung vào việc xem xét các tệp chính thể hiện những thay đổi chuyển đổi quan trọng. Mặc dù AWS Transform for .NET sửa đổi nhiều tệp trong dự án của bạn, chúng ta sẽ xem xét các thay đổi thiết yếu.</p>
+<p>Để xác nhận rằng AWS Transform for .NET đã thay đổi nền tảng đích cho các dự án .NET, hãy xem lại tệp dự án <strong>Bookstore.Web</strong>. Để làm điều này, chọn nút <strong>Show changes</strong> bên cạnh đường dẫn: <strong>C:\code\bobs-used-bookstore-classic\app\Bookstore.Web.csproj.</strong></p>
+<p><strong><img src="../../../static/images/3-BlogImage/Blog1/blog1-16.png"></strong></p>
+<p><em>Hình 17 – Hiển thị thay đổi cho Bookstore.Web.csproj</em></p>
+<p>Trong <strong>cửa sổ View diff</strong> xuất hiện, hãy lưu ý rằng AWS Transform for .NET đã thay đổi nền tảng mục tiêu (target framework) của Bookstore.Web sang **.**NET 8.</p>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-17.png"></p>
+<p><em>Hình 18 – So sánh sự khác biệt cho Bookstore.Web.csproj</em></p>
+<p>Bạn cũng sẽ nhận thấy rằng AWS Transform for .NET đã thay đổi tham chiếu cho <strong>Bookstore.Common</strong> sang phiên bản 2.0.0, là phiên bản gói NuGet nhắm tới **.**NET 8.</p>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-18.png"></p>
+<p><em>Hình 19 – Nâng cấp phiên bản gói NuGet</em></p>
+<p>Để xác nhận rằng AWS Transform for .NET đã thực hiện các thay đổi trong các tệp mã nguồn, hãy xem lại thay đổi của tệp: <strong><code>C:\code\bobs-used-bookstore-classic\app\Bookstore.Web\Controllers\AddressController.cs</code></strong></p>
+<p>Bạn sẽ thấy rằng AWS Transform for .NET đã thay đổi các tham chiếu namespace để tương thích với .NET 8.</p>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-19.png"></p>
+<p><em>Hình 20 – So sánh sự khác biệt cho AddressController.cs</em></p>
+<p>Để xác nhận rằng AWS Transform for .NET đã thay đổi mã Razor trong các view MVC của bạn, hãy xem các thay đổi được thực hiện trong:<br>
+<strong><code>C:\code\bobs-used-bookstore-classic\app\Bookstore.Web\Areas\Admin\Views\ReferenceData\CreateUpdate.cshtml</code></strong></p>
+<p>Bạn sẽ thấy rằng AWS Transform for .NET đã thay đổi lệnh gọi phương thức <strong>Html.GetSelectListForEnum</strong>.</p>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-20.png"></p>
+<p><em>Hình 21 – So sánh sự khác biệt cho CreateUpdate.cshtml (Mã Razor trong MVC view)</em></p>
+<p>Chọn nút <strong>Select All</strong> nằm trong bảng <strong>Show Diff</strong>. Thao tác này sẽ chọn tất cả các tệp đã được chỉnh sửa hiển thị trong bảng.<img src="../../../static/images/3-BlogImage/Blog1/blog1-21.png"></p>
+<p><em>Hình 22 – Chọn tất cả thay đổi</em></p>
+<p>Chọn nút <strong>Apply Changes</strong>. AWS Transform for .NET sẽ áp dụng các thay đổi mã được đề xuất và các chuyển đổi vào <strong>mã nguồn gốc của bạn</strong>, cập nhật các tệp bằng mã đã được sửa đổi mới.</p>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-22.png"></p>
+<p><em>Hình 23 – Áp dụng thay đổi</em></p>
+<h3 id="bước-6-chạy-ứng-dụng--các-công-việc-còn-tồn"><strong>Bước 6: Chạy ứng dụng / Các công việc còn tồn</strong></h3>
+<p>Mã nguồn ban đầu sử dụng Autofac để kích hoạt cơ chế dependency injection. Để xem lại mã gốc, trong Solution Explorer, dưới dự án <strong>Bookstore.Web</strong>, mở tệp <strong>App_Start\DependencyInjectionSetup.cs.bak.</strong> ASP.NET Core trong .NET 8 đi kèm cơ chế Dependency Injection tích hợp sẵn. Trong bài viết này, bạn sẽ thêm mã trong middleware của ASP.NET Core, sử dụng dependency injection tích hợp để thay thế chức năng do Autofac cung cấp. Tuy nhiên, trong các ứng dụng của riêng bạn, bạn có thể đánh giá xem gói ưa thích có hỗ trợ .NET 8 hay không và tiếp tục sử dụng nếu muốn.</p>
+<p>Trong <strong>Bookstore.Web</strong>, mở <strong>Program.cs.</strong></p>
+<p>Sao chép và dán đoạn mã sau để thay thế nội dung của <strong>Program.cs</strong>.</p>
+<p>using Microsoft.AspNetCore.Hosting;</p>
+<p>using Microsoft.Extensions.Configuration;</p>
+<p>using Microsoft.Extensions.DependencyInjection;</p>
+<p>using Microsoft.Extensions.Hosting;</p>
+<p>using Microsoft.Extensions.Logging;</p>
+<p>using System;</p>
+<p>using System.Configuration;</p>
+<p>using System.Data.Entity;</p>
+<p>using System.Linq;</p>
+<p>using System.Collections.Generic;</p>
+<p>namespace Bookstore</p>
+<p>{</p>
+<pre><code>public class Program
+
+{
+
+    public static void Main(string\[\] args)
+
+    {
+
+        var builder \= WebApplication.CreateBuilder(args);
+
+        // Apply environment settings from AppSettings
+
+        builder.Configuration.GetSection(&quot;AppSettings&quot;)
+
+            .GetChildren()
+
+            .Where(setting \=\&gt; setting.Key \== &quot;Environment&quot;)
+
+            .ToList()
+
+            .ForEach(setting \=\&gt; builder.Environment.EnvironmentName \= setting.Value);
+
+        // Store configuration in static ConfigurationManager
+
+        ConfigurationManager.Configuration \= builder.Configuration;
+
+        // Add services to the container
+
+        builder.Services.AddControllersWithViews()
+
+            .AddRazorOptions(options \=\&gt; {
+
+                // Add area view location formats
+
+                options.ViewLocationFormats.Add(&quot;/Areas/{2}/Views/{1}/{0}.cshtml&quot;);
+
+                options.ViewLocationFormats.Add(&quot;/Areas/{2}/Views/Shared/{0}.cshtml&quot;);
+
+                options.AreaViewLocationFormats.Add(&quot;/Areas/{2}/Views/{1}/{0}.cshtml&quot;);
+
+                options.AreaViewLocationFormats.Add(&quot;/Areas/{2}/Views/Shared/{0}.cshtml&quot;);
+
+            });
+
+        AddServices(builder.Services, builder);
+
+        var app \= builder.Build();
+
+        // Configure the HTTP request pipeline
+
+        if (app.Environment.IsDevelopment())
+
+            app.UseDeveloperExceptionPage();
+
+        else
+
+        {
+
+            app.UseExceptionHandler(&quot;/Home/Error&quot;);
+
+            app.UseHsts();
+
+        }
+
+        // ...
+
+    }
+
+}
+</code></pre>
+<p>}</p>
+<p>Để xác minh ứng dụng đã được chuyển đổi của bạn:</p>
+<ol>
+<li>
+<p>Trong Visual Studio, nhấn <strong>F5</strong> hoặc chọn <strong>Debug,  Start Debugging.</strong></p>
+</li>
+<li>
+<p>Ứng dụng sẽ khởi chạy trong trình duyệt mặc định của bạn.</p>
+</li>
+<li>
+<p>Xác nhận rằng ứng dụng đã được chuyển đổi của bạn chạy đúng như mong đợi.</p>
+</li>
+</ol>
+<p><img src="../../../static/images/3-BlogImage/Blog1/blog1-23.png"></p>
+<p><em>Hình 24 – Ứng dụng .NET 8 đã được chuyển đổi chạy trong trình duyệt</em></p>
+<h3 id="dọn-dẹp-cleanup"><strong>Dọn dẹp (Cleanup)</strong></h3>
+<p>Để dọn các tài nguyên sử dụng cho bài viết này, bạn chỉ cần xóa mã nguồn ứng dụng clone khỏi hệ thống file của bạn. Không có dịch vụ AWS nào được tạo ra trong bài viết này cần dọn qua console AWS.</p>
+<h2 id="kết-luận-conclusion"><strong>Kết luận (Conclusion)</strong></h2>
+<p>Việc ra mắt chính thức của AWS Transform mang đến những tính năng mới đầy thú vị cho các nhà phát triển .NET. Giờ đây, khách hàng có thể hoàn tất quá trình chuyển đổi các ứng dụng MVC, bao gồm cả các ứng dụng có Razor views, hỗ trợ các dự án chứa gói NuGet riêng, và truy cập báo cáo tóm tắt quá trình chuyển đổi (transformation summary report), trong đó trình bày chi tiết các thay đổi đã được thực hiện. Đây là một giải pháp tiết kiệm chi phí, không phát sinh thêm phí khi sử dụng AWS Transform for .NET.</p>
+<p>Lợi ích của việc chuyển ứng dụng sang Linux là vô cùng thuyết phục: <a href="https://aws.amazon.com/blogs/aws/aws-transform-for-net-the-first-agentic-ai-service-for-modernizing-net-applications-at-scale/">Các ứng dụng giảm 40% chi phí vận hành, vì bạn tiết kiệm được chi phí bản quyền Windows, chạy nhanh hơn từ 1,5 đến 2 lần nhờ hiệu năng được cải thiện, và xử lý khối lượng công việc tăng trưởng hiệu quả hơn 50% nhờ khả năng mở rộng vượt trội.</a></p>
+<p>Chúng tôi trân trọng mời bạn <a href="https://aws.amazon.com/transform/net/">chuyển đổi các ứng dụng .NET</a> của mình — chưa bao giờ có thời điểm nào tốt hơn để thực hiện điều đó.</p>
+<hr>
+<p>AWS hiện có nhiều dịch vụ hơn đáng kể, cùng nhiều tính năng hơn trong từng dịch vụ, so với bất kỳ nhà cung cấp đám mây nào khác, giúp việc di chuyển các ứng dụng hiện có của bạn lên đám mây trở nên nhanh hơn, dễ dàng hơn và tiết kiệm chi phí hơn, đồng thời cho phép bạn xây dựng gần như mọi thứ bạn có thể tưởng tượng. Hãy mang đến cho các ứng dụng Microsoft của bạn hạ tầng mà chúng cần để thúc đẩy những kết quả kinh doanh mà bạn mong muốn. Truy cập các blog <a href="https://aws.amazon.com/blogs/dotnet/">.NET on AWS</a> và <a href="https://aws.amazon.com/blogs/database/">AWS Database</a> của chúng tôi để tìm hiểu thêm hướng dẫn và các lựa chọn bổ sung cho khối lượng công việc Microsoft (Microsoft workloads) của bạn. <a href="https://pages.awscloud.com/MAP-windows-contact-us.html">Liên hệ với chúng tôi</a> ngay hôm nay để bắt đầu hành trình di cư và hiện đại hóa (migration and modernization journey) của bạn.</p>
+<p>Neeraj Handa</p>
+<p>Neeraj Handa là Kiến trúc sư Giải pháp Chuyên biệt (Specialist Solutions Architect) tại Amazon Web Services (AWS), nơi anh hợp tác với các khách hàng doanh nghiệp để đẩy nhanh quá trình phát triển và hiện đại hóa ứng dụng bằng cách sử dụng các dịch vụ AI sinh (generative AI services). Anh đam mê việc hỗ trợ các tổ chức chuyển đổi vòng đời phát triển phần mềm (software development lifecycle) nhằm đạt được năng suất cao hơn và chất lượng phần mềm tốt hơn thông qua việc ứng dụng các công nghệ trí tuệ nhân tạo (AI technologies).</p>
+<h3 id="artur-rodrigues">Artur Rodrigues</h3>
+<p>Artur Rodrigues là Kiến trúc sư Giải pháp Chính (Principal Solutions Architect) chuyên về Generative AI tại Amazon Web Services (AWS), nơi anh giúp các nhà phát triển khai thác các công nghệ AI tiên tiến để nâng cao quy trình làm việc và thúc đẩy đổi mới sáng tạo. Ngoài công việc, Artur yêu thích đạp xe và khám phá thiên nhiên tươi đẹp của British Columbia, Canada.</p>
+<h3 id="juveria-kanodia">Juveria Kanodia</h3>
+<p>Juveria Kanodia là Trưởng Bộ phận Kỹ thuật (Head of Engineering) trong tổ chức AWS Agentic AI .NET Modernization. Cô lãnh đạo nhóm kỹ sư phát triển các giải pháp tận dụng những tiến bộ mới nhất trong AI sinh và AI tác nhân (generative and agentic AI) để chuyển đổi khối lượng công việc Windows cho doanh nghiệp. Juveria có hơn 20 năm kinh nghiệm lãnh đạo kỹ thuật trong các dịch vụ quy mô lớn dựa trên AI và B2B. Cô có bằng Thạc sĩ Khoa học Máy tính tại Rochester Institute of Technology (RIT), chuyên ngành Khai phá dữ liệu (Data Mining), và sở hữu nhiều bằng sáng chế trong lĩnh vực điện toán đám mây và trí tuệ nhân tạo.and B2B large-scale services. Juveria has a Master&rsquo;s Degree in Computer Science from RIT, with specialization in Data Mining, and holds several patents in cloud computing and AI.</p>
+<h3 id="mark-fawaz">Mark Fawaz</h3>
+<p>Mark Fawaz là Kỹ sư Phần mềm Cao cấp (Senior Software Development Engineer – SDE) trong tổ chức AWS Agentic AI, tập trung vào việc hỗ trợ khách hàng di chuyển, hiện đại hóa và tối ưu hóa các khối lượng công việc .NET và Windows của họ trên nền tảng AWS.</p>
+
+
+
+
+
+<footer class=" footline" >
+	
+</footer>
+
+        
+        </div> 
+        
+
+      </div>
+
+    <div id="navigation">
+        
+        
+        
+        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+            
+        
+        
+        
+
+
+	 
+	 
+		
+			<a class="nav nav-prev" href="../../../vi/3-blogstranslated/" title="Các bài blogs đã dịch"> <i class="fa fa-chevron-left"></i></a>
+		
+		
+			<a class="nav nav-next" href="../../../vi/3-blogstranslated/3.2-blog2/" title="Blog 2" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
+		
+	
+    </div>
+
+    </section>
+    
+    <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
+      <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
+    </div>
+    <script src="../../../js/clipboard.min.js?1765249671"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1765249671"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765249671"></script>
+    <script src="../../../js/jquery.sticky.js?1765249671"></script>
+    <script src="../../../js/featherlight.min.js?1765249671"></script>
+    <script src="../../../js/highlight.pack.js?1765249671"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1765249671"></script>
+    <script src="../../../js/learn.js?1765249671"></script>
+    <script src="../../../js/hugo-learn.js?1765249671"></script>
+
+    <link href="../../../mermaid/mermaid.css?1765249671" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1765249671"></script>
+    <script>
+        mermaid.initialize({ startOnLoad: true });
+    </script>
+    <script>
+  (function (i, s, o, g, r, a, m) {
+    i["GoogleAnalyticsObject"] = r;
+    ((i[r] =
+      i[r] ||
+      function () {
+        (i[r].q = i[r].q || []).push(arguments);
+      }),
+      (i[r].l = 1 * new Date()));
+    ((a = s.createElement(o)), (m = s.getElementsByTagName(o)[0]));
+    a.async = 1;
+    a.src = g;
+    m.parentNode.insertBefore(a, m);
+  })(
+    window,
+    document,
+    "script",
+    "https://www.google-analytics.com/analytics.js",
+    "ga",
+  );
+
+  ga("create", "UA-158079754-2", "auto");
+  ga("send", "pageview");
+</script>
+
+  </body>
+</html>
+
